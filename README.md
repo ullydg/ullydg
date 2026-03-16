@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**ullydg/ullydg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Ullysses Dutra.
 
-Here are some ideas to get you started:
+🎓 Estudante de Cloud e DevOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou estudando e praticando:
+
+- AWS
+- Terraform
+- Linux
+- Python
+- Git e GitHub
+
+## 🚀 Objetivo
+
+Desenvolver habilidades em infraestrutura na nuvem, automação e práticas DevOps.
+
+## 📚 Projetos
+
+Aqui no meu GitHub você encontrará projetos relacionados a:
+
+- Infraestrutura como Código com Terraform
+- Estudos de Linux e automação
+- Projetos de desenvolvimento web
+
+## 📫 Contato
+
+LinkedIn: https://www.linkedin.com/in/ullyssesdutra
